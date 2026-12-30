@@ -262,19 +262,19 @@ const PaymentConfirmationEmailSpanish = ({
               </Text>
               <div className="flex justify-around mt-4">
                 <Link
-                  href="https://drwebstudio.com"
+                  href="https://www.dr-webstudio.com/es"
                   className="text-gray-500 text-sm"
                 >
                   DR Web Studio
                 </Link>
                 <Link
-                  href="https://www.dr-webstudio.com/en/privacy-policy"
+                  href="https://www.dr-webstudio.com/es/politica-de-privacidad"
                   className="text-gray-500 text-sm"
                 >
                   Política de Privacidad
                 </Link>
                 <Link
-                  href="https://www.dr-webstudio.com/en/terms-of-service"
+                  href="https://www.dr-webstudio.com/es/terminos-de-servicio"
                   className="text-gray-500 text-sm"
                 >
                   Términos de Servicio

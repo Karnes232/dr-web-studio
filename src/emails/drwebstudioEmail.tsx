@@ -367,7 +367,7 @@ const PaymentConfirmationEmail = ({
 
               <div className="flex justify-around mt-4">
                 <Link
-                  href="https://drwebstudio.com"
+                  href="https://www.dr-webstudio.com/en"
                   className="text-gray-500 text-sm "
                 >
                   DR Web Studio
